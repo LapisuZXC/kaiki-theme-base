@@ -13,7 +13,8 @@ kaiki theme import https://github.com/LapisuZXC/kaiki-theme-base
 | `yomi` | Twilight violet dusk, pale lavender and rose |
 
 An import can be repeated: a theme you have not changed gets the files it is
-missing and keeps your settings.
+missing and keeps your settings. For a theme you have changed, add
+`--keep`: it adds only the wallpapers and leaves your version alone.
 
 ## Dependencies
 
