@@ -18,8 +18,8 @@ missing and keeps your settings. For a theme you have changed, add
 
 ## Dependencies
 
-- **KaikiDE newer than 0.4.0.** In 0.4.0 both themes are built in, and it refuses to
-  import them.
+- **KaikiDE 0.6.0 or newer.** Yomi uses the window animation `gaze`, which 0.5.0 does not
+  know and refuses. In 0.4.0 both themes are built in.
 - **From KaikiDE's base packages:** `ttf-jetbrains-mono-nerd`, `noto-fonts-cjk` and the
   cursors of `bibata-cursor-theme`.
 - KaikiDE keeps a copy of each `theme.json` in `configs/moved/themes/`, for machines that
