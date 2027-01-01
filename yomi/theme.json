@@ -25,7 +25,8 @@
     "radius": 4,
     "border_width": 1,
     "glow_intensity": 0.24,
-    "layout": "shrine"
+    "layout": "shrine",
+    "launcher": "eyes"
   },
   "anim": {
     "window_style": "gaze",
@@ -59,6 +60,7 @@
     "info": "#93b0cc",
     "purple": "#b8a3db"
   },
+  "oddities": true,
   "reading": {
     "text": "#f4f2fa",
     "new": "#f5bfca",
